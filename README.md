@@ -15,8 +15,8 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Yellowpages Business API](#yellowpages-business-api) | `/v2/yellowpages/business` | 2 | Extract a full Yellow Pages business profile from a listing URL, including phone, website, categories, and ratings via browser rendering. |
-| [Yellowpages Search API](#yellowpages-search-api) | `/v2/yellowpages/search` | 2 | Search Yellow Pages businesses from a full search URL and retrieve names, phones, addresses, ratings, opening hours, and pagination via browser rendering. |
+| [Yellowpages Business API](#yellowpages-business-api) | `/v2/yellowpages/business` | 200 | Extract a full Yellow Pages business profile from a listing URL, including phone, website, categories, and ratings via browser rendering. |
+| [Yellowpages Search API](#yellowpages-search-api) | `/v2/yellowpages/search` | 200 | Search Yellow Pages businesses from a full search URL and retrieve names, phones, addresses, ratings, opening hours, and pagination via browser rendering. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Extract a full Yellow Pages business profile from a listing URL, including phone, website, categories, and ratings via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/yellowpages/business` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/yellowpages/business` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -152,7 +152,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Yellow Pages businesses from a full search URL and retrieve names, phones, addresses, ratings, opening hours, and pagination via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/yellowpages/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/yellowpages/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -359,7 +359,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/yellowpages/business` **2**, `/v2/yellowpages/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/yellowpages/business` **200**, `/v2/yellowpages/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Yellowpages API return?
 
